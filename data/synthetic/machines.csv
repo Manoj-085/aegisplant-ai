@@ -1,0 +1,17 @@
+machine_id,machine_name,machine_type,production_line,criticality,downtime_cost_per_hr,installation_date,operating_hours,temperature_c,vibration_mms,pressure_bar,last_maintenance_date,previous_failures,est_repair_hours,is_synthetic
+M001,CNC Precision Spindle #1,CNC Machining Center,Line A - Precision Machining,Critical,8500.0,2020-03-15,19420,86.03,7.13,5.02,2026-09-09,4,8.0,1
+M002,CNC 5-Axis Mill #2,CNC Machining Center,Line A - Precision Machining,High,5600.0,2021-07-10,14850,71.82,4.2,5.89,2026-10-17,2,6.0,1
+M003,CNC Lathe Cell #3,CNC Machining Center,Line A - Precision Machining,High,4900.0,2022-05-20,11200,59.89,2.44,6.47,2026-11-20,1,4.0,1
+M004,Heavy Hydraulic Press #1,Hydraulic Press,Line B - Forming & Molding,Critical,7200.0,2019-11-04,22150,82.2,7.66,143.41,2026-09-21,3,7.0,1
+M005,Stamping Press #2,Hydraulic Press,Line B - Forming & Molding,High,4800.0,2021-02-18,16400,68.27,4.82,170.56,2026-10-23,2,5.0,1
+M006,Injection Molder #1,Injection Molder,Line B - Forming & Molding,High,5200.0,2022-08-12,10450,71.95,2.06,140.45,2026-11-15,1,4.5,1
+M007,Main Plant Air Compressor #1,Industrial Compressor,Line D - Utilities & Packaging,Critical,6400.0,2019-06-22,24800,84.7,7.14,8.4,2026-09-26,4,6.5,1
+M008,Backup Air Compressor #2,Industrial Compressor,Line D - Utilities & Packaging,Medium,2600.0,2023-01-15,7600,69.22,2.93,10.72,2026-11-25,0,3.5,1
+M009,Robotic Spot Welder #1,Robotic Welder,Line C - Assembly & Welding,High,4400.0,2021-09-01,13900,51.4,1.86,5.1,2026-11-07,1,4.0,1
+M010,Robotic Seam Welder #2,Robotic Welder,Line C - Assembly & Welding,High,4600.0,2020-10-14,17300,63.27,3.16,5.88,2026-10-09,3,5.5,1
+M011,Main Assembly Conveyor,Conveyor Drive,Line C - Assembly & Welding,Critical,5900.0,2021-04-08,18200,47.32,2.94,0.94,2026-11-03,2,4.0,1
+M012,Overhead Transfer Conveyor,Conveyor Drive,Line C - Assembly & Welding,Medium,2900.0,2020-08-25,16900,66.65,6.67,1.32,2026-10-04,3,4.5,1
+M013,Process Glycol Chiller #1,Industrial Chiller,Line D - Utilities & Packaging,High,4100.0,2022-03-11,12900,42.2,1.65,13.78,2026-11-16,1,3.5,1
+M014,Mold Cooling Chiller #2,Industrial Chiller,Line D - Utilities & Packaging,Medium,2400.0,2023-06-05,6900,43.92,2.18,14.32,2026-11-29,0,3.0,1
+M015,Automated Case Packer #1,Packaging Line,Line D - Utilities & Packaging,Medium,2800.0,2022-11-19,9400,43.31,2.68,6.03,2026-11-11,1,3.5,1
+M016,Palletizing Wrapper #2,Packaging Line,Line D - Utilities & Packaging,Low,1400.0,2023-09-10,5100,45.74,2.28,5.86,2026-11-26,0,2.5,1

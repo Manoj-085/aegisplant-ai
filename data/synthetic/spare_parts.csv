@@ -1,0 +1,25 @@
+part_id,part_name,category,machine_id,available_quantity,min_stock_level,historical_avg_monthly,unit_price,supplier_name,vendor_lead_time_days,is_synthetic
+SP001,Precision Spindle Angular Bearing,Bearings,M001,2,6,13.7,480.0,SKF Precision Industrial,24,1
+SP002,CNC Spindle Servo Drive Module,Electronics,M001,1,3,3.2,1850.0,Fanuc Motion Systems,30,1
+SP003,Coolant High-Pressure Pump Seal,Seals & Gaskets,M002,4,5,7.63,145.0,Parker Hannifin Corp,14,1
+SP004,5-Axis Ball Screw Nut Assembly,Mechanical,M002,3,3,2.63,920.0,THK Linear Tech,21,1
+SP005,Main Ram Hydraulic Seal Kit,Seals & Gaskets,M004,1,5,10.97,310.0,Parker Hannifin Corp,18,1
+SP006,Proportional Hydraulic Valve,Hydraulics,M004,2,4,4.63,1120.0,Bosch Rexroth AG,26,1
+SP007,Press Overload Relief Cartridge,Hydraulics,M005,5,4,4.2,420.0,Bosch Rexroth AG,19,1
+SP008,Heater Band & Thermocouple Set,Thermal,M006,7,5,6.53,165.0,Omega Thermal Supply,10,1
+SP009,Rotary Screw Intake Valve Kit,Pneumatics,M007,2,5,8.37,640.0,Atlas Copco Parts,21,1
+SP010,Compressor Oil Separator Element,Filters,M007,3,6,11.83,215.0,Atlas Copco Parts,12,1
+SP011,Backup Compressor Air Filter,Filters,M008,12,6,3.73,95.0,Atlas Copco Parts,9,1
+SP012,Welding Torch Contact Tip Pack,Consumables,M009,18,12,14.9,68.0,Lincoln Electric Pro,7,1
+SP013,Wire Feed Drive Roll Assembly,Mechanical,M010,3,5,6.67,290.0,Lincoln Electric Pro,16,1
+SP014,Weld Inverter IGBT Power Board,Electronics,M010,1,2,2.43,1450.0,Fanuc Motion Systems,28,1
+SP015,Conveyor Gearbox Tapered Bearing,Bearings,M011,4,5,6.27,340.0,SKF Precision Industrial,20,1
+SP016,VFD Motor Controller 15kW,Electronics,M012,1,3,4.03,980.0,Siemens Drive Tech,25,1
+SP017,Transfer Chain Tensioner Sprocket,Mechanical,M012,3,4,5.83,230.0,THK Linear Tech,15,1
+SP018,Chiller Glycol Circulator Gasket,Seals & Gaskets,M013,38,8,2.67,85.0,Parker Hannifin Corp,10,1
+SP019,Refrigerant Expansion Valve,Thermal,M013,5,4,2.7,390.0,Omega Thermal Supply,14,1
+SP020,Mold Chiller Flow Switch,Electronics,M014,6,3,2.23,195.0,Siemens Drive Tech,12,1
+SP021,Vacuum Suction Cup & Manifold,Pneumatics,M015,10,8,8.47,110.0,Parker Hannifin Corp,9,1
+SP022,Case Packer Timing Belt,Mechanical,M015,42,6,2.4,130.0,THK Linear Tech,11,1
+SP023,Turntable Optical Proximity Sensor,Electronics,M016,9,4,2.0,125.0,Siemens Drive Tech,10,1
+SP024,CNC Tool Changer Gripper Finger,Mechanical,M003,5,4,4.13,275.0,SKF Precision Industrial,16,1

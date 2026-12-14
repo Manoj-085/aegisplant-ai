@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: aegisplant-ai
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt && npm --prefix frontend install && npm --prefix frontend run build
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: AEGISPLANT_ENV
+        value: production
+      - key: PYTHON_VERSION
+        value: 3.11.9
